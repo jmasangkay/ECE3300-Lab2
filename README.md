@@ -18,21 +18,15 @@ The design uses:
 
 # Lab 2 - Simulation Results
 
-## Binary-to-BCD Converter
+## Binary-to-BCD Simulation
 
-The simulation verifies the functionality of the 8-bit binary-to-BCD converter.
-
-### Binary-to-BCD Simulation
-
-![Binary-to-BCD Simulation](bin2bcd_simulation.png)
+![Binary-to-BCD Simulation](Simulation/Simulation_Lab%202/bin2bcd_simulation.png)
 
 ---
 
-## Binary-to-BCD Add-3 Block
+## Binary-to-BCD Add-3 Block Diagram
 
-The following image shows the Add-3 block used as part of the double dabble Binary-to-BCD conversion design.
-
-![Binary-to-BCD Add-3 Block](bin2bcd_add3block.png)
+![Binary-to-BCD Add-3 Block](Simulation/Simulation_Lab%202/bin2bcd_add3block.png)
 
 ---
 
@@ -42,9 +36,8 @@ The Binary-to-BCD converter was tested using:
 
 - `bin2bcd_tb.v`
 
-The testbench checks multiple binary input values and verifies that the converter produces the correct 12-bit BCD output.
+The testbench verifies multiple binary input values and checks the corresponding 12-bit BCD output.
 
----
 
 ## Part 2 - Simple Calculator with BCD Output
 
