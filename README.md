@@ -49,6 +49,7 @@ For a negative subtraction result, the positive magnitude is sent to the BCD con
 
 ## Part 2 Block Diagram
 
+![Simple Calculator Block Diagram](https://github.com/jmasangkay/ECE3300-Lab2/blob/main/Diagram/Lab%202%20-%20Diagram.png)
 ![Simple Calculator Block Diagram](bin2bcd_add3block.png)(https://github.com/jmasangkay/ECE3300-Lab2/blob/main/Simulation/Simulation_Lab%202/bin2bcd_add3block.png) 
 
 ---
