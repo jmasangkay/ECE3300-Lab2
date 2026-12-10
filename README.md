@@ -20,7 +20,7 @@ The design uses:
 
 The following simulation verifies the functionality of the Binary-to-BCD converter.
 
-![Binary to BCD Simulation](bin2bcd_simulation.png)
+![Binary to BCD Simulation](bin2bcd_simulation.png)(https://github.com/jmasangkay/ECE3300-Lab2/blob/main/Simulation/Simulation_Lab%202/bin2bcd_simulation.png)
 
 ---
 
