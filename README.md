@@ -16,11 +16,33 @@ The design uses:
 - `bin2bcd.v`
 - `bin2bcd_tb.v`
 
-### Simulation
+# Lab 2 - Simulation Results
 
-The following simulation verifies the functionality of the Binary-to-BCD converter.
+## Binary-to-BCD Converter
 
-![Binary to BCD Simulation](bin2bcd_simulation.png)(https://github.com/jmasangkay/ECE3300-Lab2/blob/main/Simulation/Simulation_Lab%202/bin2bcd_simulation.png)
+The simulation verifies the functionality of the 8-bit binary-to-BCD converter.
+
+### Binary-to-BCD Simulation
+
+![Binary-to-BCD Simulation](bin2bcd_simulation.png)
+
+---
+
+## Binary-to-BCD Add-3 Block
+
+The following image shows the Add-3 block used as part of the double dabble Binary-to-BCD conversion design.
+
+![Binary-to-BCD Add-3 Block](bin2bcd_add3block.png)
+
+---
+
+## Testbench
+
+The Binary-to-BCD converter was tested using:
+
+- `bin2bcd_tb.v`
+
+The testbench checks multiple binary input values and verifies that the converter produces the correct 12-bit BCD output.
 
 ---
 
@@ -50,7 +72,7 @@ For a negative subtraction result, the positive magnitude is sent to the BCD con
 ## Part 2 Block Diagram
 
 ![Simple Calculator Block Diagram](https://github.com/jmasangkay/ECE3300-Lab2/blob/main/Diagram/Lab%202%20-%20Diagram.png)
-![Simple Calculator Block Diagram](bin2bcd_add3block.png)(https://github.com/jmasangkay/ECE3300-Lab2/blob/main/Simulation/Simulation_Lab%202/bin2bcd_add3block.png) 
+
 
 ---
 
